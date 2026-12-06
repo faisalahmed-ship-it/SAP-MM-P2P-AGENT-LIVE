@@ -1,0 +1,8 @@
+company_code,company_name,currency,plant,plant_name,storage_location,sloc_description
+1000,Aurelius Maschinenbau GmbH,EUR,1010,Berlin Plant,0001,Main Warehouse
+1000,Aurelius Maschinenbau GmbH,EUR,1010,Berlin Plant,RM01,Raw Material Store
+1000,Aurelius Maschinenbau GmbH,EUR,1020,Hamburg Plant,0001,Main Warehouse
+1000,Aurelius Maschinenbau GmbH,EUR,1020,Hamburg Plant,0002,Finished Goods
+2000,Aurelius Manufacturing Inc.,USD,2010,Austin Plant,0001,Main Warehouse
+2000,Aurelius Manufacturing Inc.,USD,2010,Austin Plant,RM01,Raw Material Store
+2000,Aurelius Manufacturing Inc.,USD,2010,Austin Plant,0002,Finished Goods

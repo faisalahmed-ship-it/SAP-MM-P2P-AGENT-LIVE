@@ -1,0 +1,28 @@
+material_id,description,material_type,plant,storage_location,unrestricted_stock,quality_inspection_stock,blocked_stock,reorder_point,standard_price
+RM-100,Steel sheet 2mm,ROH,1010,RM01,175,0,60,350,18.25
+RM-100,Steel sheet 2mm,ROH,2010,RM01,200,100,0,150,20.57
+RM-101,Aluminium rod 20mm,ROH,1010,RM01,125,50,10,300,9.52
+RM-101,Aluminium rod 20mm,ROH,2010,RM01,325,0,30,100,10.85
+RM-102,Copper wire 1.5mm,ROH,1010,RM01,300,100,60,300,6.48
+RM-102,Copper wire 1.5mm,ROH,2010,RM01,350,25,30,250,6.95
+RM-103,Plastic granulate PA6,ROH,1010,RM01,0,0,60,400,2.74
+RM-103,Plastic granulate PA6,ROH,2010,RM01,225,0,0,200,2.95
+RM-104,Rubber seal set,ROH,1010,RM01,150,0,0,250,1.36
+RM-104,Rubber seal set,ROH,2010,RM01,50,100,10,400,1.49
+RM-105,Fastener kit M8,ROH,1010,RM01,125,50,0,250,0.46
+RM-105,Fastener kit M8,ROH,2010,RM01,575,50,0,300,0.5
+HB-200,Motor housing,HALB,1010,0001,350,0,0,100,42.9
+HB-200,Motor housing,HALB,1020,0001,150,25,0,400,41.88
+HB-200,Motor housing,HALB,2010,0001,575,0,0,400,45.8
+HB-201,Control board v2,HALB,1010,0001,425,100,60,350,68.6
+HB-201,Control board v2,HALB,1020,0001,250,50,60,300,66.96
+HB-201,Control board v2,HALB,2010,0001,600,0,60,250,75.64
+HB-202,Gear assembly,HALB,1010,0001,500,0,0,150,56.06
+HB-202,Gear assembly,HALB,1020,0001,500,25,0,400,53.57
+HB-202,Gear assembly,HALB,2010,0001,500,0,60,300,60.5
+FG-300,Pump unit A,FERT,1020,0002,725,0,0,350,303.3
+FG-300,Pump unit A,FERT,2010,0002,875,50,0,350,346.05
+FG-301,Pump unit B,FERT,1020,0002,625,0,0,250,406.79
+FG-301,Pump unit B,FERT,2010,0002,800,25,0,150,441.17
+FG-302,Valve kit,FERT,1020,0002,175,0,60,400,117.55
+FG-302,Valve kit,FERT,2010,0002,675,50,0,350,131.09
