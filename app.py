@@ -18,7 +18,7 @@ def load_data():
     tables = {}
     file_names = ["org_structure", "materials", "purchase_orders", "goods_receipts", "invoices"]
     for name in file_names:
-        file_path = os.path.join("data", f"{name}.csv")
+        file_path = f"{name}.csv"
         if os.path.exists(file_path):
             tables[name] = pd.read_csv(file_path)
     return tables
